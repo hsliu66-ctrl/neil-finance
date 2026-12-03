@@ -7,19 +7,19 @@
   "schema": 1,
   "series": {
     "ECB_EURUSD": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "ECB",
-      "value": 1.0856
+      "value": 1.0827
     },
     "ECB_USDCNY": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "ECB",
-      "value": 6.660464
+      "value": 6.658724
     },
     "ECB_USDJPY": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "ECB",
-      "value": 161.357775
+      "value": 160.349127
     },
     "UST_10Y": {
       "date": "2026-11-30",
