@@ -7,79 +7,79 @@
   "schema": 1,
   "series": {
     "ECB_EURUSD": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "ECB",
-      "value": 1.0801
+      "value": 1.0865
     },
     "ECB_USDCNY": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "ECB",
-      "value": 6.670586
+      "value": 6.665716
     },
     "ECB_USDJPY": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "ECB",
-      "value": 161.049903
+      "value": 160.432582
     },
     "UST_10Y": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 5.08
+      "value": 5.01
     },
     "UST_1M": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 4.29
+      "value": 4.28
     },
     "UST_1Y": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 4.71
+      "value": 4.68
     },
     "UST_20Y": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 5.47
+      "value": 5.41
     },
     "UST_2M": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 4.35
+      "value": 4.36
     },
     "UST_2Y": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 4.86
+      "value": 4.79
     },
     "UST_30Y": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 5.42
+      "value": 5.37
     },
     "UST_3M": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 4.34
+      "value": 4.37
     },
     "UST_3Y": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 4.89
+      "value": 4.78
     },
     "UST_5Y": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 4.92
+      "value": 4.84
     },
     "UST_6M": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 4.52
+      "value": 4.54
     },
     "UST_7Y": {
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "source": "U.S. Treasury",
-      "value": 4.99
+      "value": 4.91
     }
   },
   "sources": {
