@@ -551,6 +551,11 @@
         "date": "2026-12-11",
         "source": "ECB",
         "value": 1.082
+      },
+      {
+        "date": "2026-12-14",
+        "source": "ECB",
+        "value": 1.0754
       }
     ],
     "ECB_USDCNY": [
@@ -1103,6 +1108,11 @@
         "date": "2026-12-11",
         "source": "ECB",
         "value": 6.680591
+      },
+      {
+        "date": "2026-12-14",
+        "source": "ECB",
+        "value": 6.692022
       }
     ],
     "ECB_USDJPY": [
@@ -1655,6 +1665,11 @@
         "date": "2026-12-11",
         "source": "ECB",
         "value": 161.201479
+      },
+      {
+        "date": "2026-12-14",
+        "source": "ECB",
+        "value": 161.865352
       }
     ],
     "UST_10Y": [
