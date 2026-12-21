@@ -2,6 +2,14 @@
   "weeks": [
     {
       "articleCount": 0,
+      "dataFile": "data/weekly/2026-W51.json",
+      "from": "2026-12-14",
+      "seriesCount": 15,
+      "to": "2026-12-20",
+      "week": "2026-W51"
+    },
+    {
+      "articleCount": 0,
       "dataFile": "data/weekly/2026-W50.json",
       "from": "2026-12-07",
       "seriesCount": 15,
