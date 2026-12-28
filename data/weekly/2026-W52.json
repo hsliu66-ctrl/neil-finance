@@ -1,0 +1,204 @@
+{
+  "articles": [],
+  "from": "2026-12-21",
+  "market": {
+    "ECB_EURUSD": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "ECB",
+        "value": 1.0707
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "ECB",
+        "value": 1.0695
+      },
+      "observations": 4
+    },
+    "ECB_USDCNY": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "ECB",
+        "value": 6.704212
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "ECB",
+        "value": 6.679102
+      },
+      "observations": 4
+    },
+    "ECB_USDJPY": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "ECB",
+        "value": 161.623237
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "ECB",
+        "value": 161.954184
+      },
+      "observations": 4
+    },
+    "UST_10Y": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 5.02
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 5.04
+      },
+      "observations": 4
+    },
+    "UST_1M": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 4.31
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 4.35
+      },
+      "observations": 4
+    },
+    "UST_1Y": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 4.76
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 4.77
+      },
+      "observations": 4
+    },
+    "UST_20Y": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 5.44
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 5.46
+      },
+      "observations": 4
+    },
+    "UST_2M": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 4.45
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 4.48
+      },
+      "observations": 4
+    },
+    "UST_2Y": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 4.86
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 4.85
+      },
+      "observations": 4
+    },
+    "UST_30Y": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 5.41
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 5.43
+      },
+      "observations": 4
+    },
+    "UST_3M": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 4.45
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 4.46
+      },
+      "observations": 4
+    },
+    "UST_3Y": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 4.86
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 4.85
+      },
+      "observations": 4
+    },
+    "UST_5Y": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 4.86
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 4.86
+      },
+      "observations": 4
+    },
+    "UST_6M": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 4.65
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 4.66
+      },
+      "observations": 4
+    },
+    "UST_7Y": {
+      "first": {
+        "date": "2026-12-21",
+        "source": "U.S. Treasury",
+        "value": 4.93
+      },
+      "last": {
+        "date": "2026-12-24",
+        "source": "U.S. Treasury",
+        "value": 4.93
+      },
+      "observations": 4
+    }
+  },
+  "schema": 1,
+  "to": "2026-12-27",
+  "week": "2026-W52"
+}
